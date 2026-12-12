@@ -285,7 +285,7 @@ function lever.tryPull()
   if okSub and type(subs) == "table" and type(subs.play) == "function" then
     subs.play({
       {
-        text = "something shifted overhead... like stone grinding open above the dark.",
+        text = "its open. the dungeon is open. find the corridor, and escape.",
         duration = 4.6
       }
     }, { replace = false })

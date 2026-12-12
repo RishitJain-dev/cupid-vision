@@ -171,7 +171,7 @@ function flashlight.tryCollect()
     if okSub and type(subtitles) == "table" and type(subtitles.play) == "function" then
       subtitles.play({
         {
-          text = "Doesn't have much battery. It won't last long.",
+          text = "it wont last long, its battery has almost run out.",
           duration = 3.2
         }
       }, { replace = false })

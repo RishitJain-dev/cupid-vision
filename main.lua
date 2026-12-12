@@ -1302,7 +1302,7 @@ local function drawHud(sw, sh)
   end
 
   if runawaychild and not endingRun then
-    local cue = "EXIT OPEN — FOLLOW THE LIGHT"
+    local cue = "EXIT OPEN. FIND THE CORRIDOR AND FOLLOW THE LIGHT. GOOD LUCK."
     local cw = hudFont:getWidth(cue)
     local cx = math.floor((sw - cw) * 0.5)
     love.graphics.setColor(0, 0, 0, 0.65)

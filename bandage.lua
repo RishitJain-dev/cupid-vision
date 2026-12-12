@@ -230,7 +230,7 @@ function bandage.tryUse()
   if okSub and type(subs) == "table" and type(subs.play) == "function" then
     subs.play({
       {
-        text = "wrapping the cut... that should stop the bleeding.",
+        text = "that should help. feel better?",
         duration = 3.6
       }
     }, { replace = false })
